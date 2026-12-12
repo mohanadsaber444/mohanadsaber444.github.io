@@ -70,6 +70,7 @@ h2{font-size:clamp(1.6rem,3vw,2.15rem);letter-spacing:-.035em;margin:5px 0 0}
 .grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
 .card{background:linear-gradient(145deg,var(--surface2),var(--surface));border:1px solid var(--line);border-radius:8px;padding:22px;min-width:0;transition:border-color .2s}.card:hover{border-color:#40516a}
 .card h3{font-size:1.08rem;margin:0 0 8px}
+.card-img{display:block;width:100%;height:auto;border:1px solid var(--line);border-radius:6px;margin-bottom:16px}
 .card p{color:var(--muted);margin:0}
 .card-top{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-bottom:14px}
 .status{font-size:.72rem;color:var(--accent);border:1px solid rgba(0,212,255,.35);background:var(--accent-soft);padding:4px 9px;border-radius:999px;white-space:nowrap}
@@ -153,6 +154,7 @@ html[dir="rtl"] h1{letter-spacing:0}
     <div class="section-head"><div class="kicker">03 / <span data-en="SELECTED WORK" data-ar="أعمال مختارة">SELECTED WORK</span></div><h2 data-en="Projects" data-ar="المشاريع">Projects</h2><p class="section-copy" data-en="Selected projects, with status and implementation details." data-ar="مشاريع مختارة مع توضيح حالة كل مشروع والتقنيات المستخدمة.">A selection of practical AI projects, including work in progress.</p></div>
     <div class="grid">
       <article class="card">
+        <img class="card-img" src="arabic-rag-ui.png" alt="Arabic RAG System interface: Arabic and English questions with cited answers and sources" loading="lazy">
         <div class="card-top"><span class="status" data-en="Published · Working" data-ar="منشور · يعمل">Published · Working</span></div>
         <h3>Arabic RAG System</h3>
         <p data-en="A document Q&A system for Arabic and English. Upload a PDF or DOCX, ask a question, and get an answer with its source and page. It refuses when the documents do not contain the answer. Runs locally by default. Measured on a 30-question golden set: 100% source retrieval, 96% answer accuracy, 100% correct refusals." data-ar="نظام أسئلة وأجوبة على المستندات بالعربية والإنجليزية. ترفع ملف PDF أو DOCX وتسأل، فيأتيك الجواب مع المصدر ورقم الصفحة، ويرفض عند غياب الجواب في المستندات. يعمل محلياً بشكل افتراضي. نتائج التقييم على 30 سؤالاً: إيجاد المصدر 100%، دقة الإجابات 96%، رفض صحيح 100%.">A document Q&amp;A system for Arabic and English. Upload a PDF or DOCX, ask a question, and get an answer with its source and page. It refuses when the documents do not contain the answer. Runs locally by default. Measured on a 30-question golden set: 100% source retrieval, 96% answer accuracy, 100% correct refusals.</p>
