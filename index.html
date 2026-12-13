@@ -63,6 +63,7 @@ h1{font-size:clamp(2.5rem,7vw,5.1rem);line-height:1.08;letter-spacing:-.055em;ma
 .btn:hover{transform:translateY(-2px);border-color:var(--accent)}
 .btn.primary{background:var(--accent);color:#041019;border-color:var(--accent)}
 .metrics{display:flex;gap:30px;flex-wrap:wrap;margin-top:34px;padding-top:24px;border-top:1px solid var(--line)}.metric strong{display:block;font-size:1.75rem;line-height:1.2;color:var(--accent);font-weight:800;direction:ltr;text-align:start}.metric span{display:block;color:var(--muted);font-size:.82rem}
+.card .metrics{margin-top:18px;padding-top:16px;gap:22px}.card .metric strong{font-size:1.4rem}.metrics-note{font-size:.78rem!important;margin-top:10px!important}
 section{padding:54px 0}
 .section-head{margin-bottom:24px}
 .kicker{color:var(--accent);font-size:.76rem;font-weight:700;letter-spacing:.14em;text-transform:uppercase}
@@ -129,11 +130,6 @@ html[dir="rtl"] h1{letter-spacing:0}
         <a class="btn" href="https://www.linkedin.com/in/mohanadsaber444/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
         <a class="btn" href="https://github.com/mohanadsaber444" target="_blank" rel="noopener noreferrer">GitHub</a>
       </div>
-      <div class="metrics" aria-label="Evaluation results on a 30-question golden set">
-        <div class="metric"><strong>100%</strong><span data-en="Source retrieval" data-ar="إيجاد المصدر">Source retrieval</span></div>
-        <div class="metric"><strong>96%</strong><span data-en="Answer accuracy" data-ar="دقة الإجابات">Answer accuracy</span></div>
-        <div class="metric"><strong>100%</strong><span data-en="Correct refusals" data-ar="رفض صحيح">Correct refusals</span></div>
-      </div>
     </div>
     <aside class="hero-visual" aria-label="Current technical focus">
       <div class="focus-label" data-en="CURRENT WORK" data-ar="المشاريع الحالية">CURRENT WORK</div>
@@ -162,7 +158,13 @@ html[dir="rtl"] h1{letter-spacing:0}
       <article class="card">
         <div class="card-top"><span class="status" data-en="Published · Working" data-ar="منشور · يعمل">Published · Working</span></div>
         <h3>Arabic RAG System</h3>
-        <p data-en="A document Q&A system for Arabic and English. Upload a PDF or DOCX, ask a question, and get an answer with its source and page. It refuses when the documents do not contain the answer. Runs locally by default. Measured on a 30-question golden set: 100% source retrieval, 96% answer accuracy, 100% correct refusals." data-ar="نظام أسئلة وأجوبة على المستندات بالعربية والإنجليزية. ترفع ملف PDF أو DOCX وتسأل، فيأتيك الجواب مع المصدر ورقم الصفحة، ويرفض عند غياب الجواب في المستندات. يعمل محلياً بشكل افتراضي. نتائج التقييم على 30 سؤالاً: إيجاد المصدر 100%، دقة الإجابات 96%، رفض صحيح 100%.">A document Q&amp;A system for Arabic and English. Upload a PDF or DOCX, ask a question, and get an answer with its source and page. It refuses when the documents do not contain the answer. Runs locally by default. Measured on a 30-question golden set: 100% source retrieval, 96% answer accuracy, 100% correct refusals.</p>
+        <p data-en="A document Q&A system for Arabic and English. Upload a PDF or DOCX, ask a question, and get an answer with its source and page. It refuses when the documents do not contain the answer. Runs locally by default." data-ar="نظام أسئلة وأجوبة على المستندات بالعربية والإنجليزية. ترفع ملف PDF أو DOCX وتسأل، فيأتيك الجواب مع المصدر ورقم الصفحة، ويرفض عند غياب الجواب في المستندات. يعمل محلياً بشكل افتراضي.">A document Q&amp;A system for Arabic and English. Upload a PDF or DOCX, ask a question, and get an answer with its source and page. It refuses when the documents do not contain the answer. Runs locally by default.</p>
+        <div class="metrics" aria-label="Evaluation results on a 30-question golden set">
+          <div class="metric"><strong>100%</strong><span data-en="Source retrieval" data-ar="إيجاد المصدر">Source retrieval</span></div>
+          <div class="metric"><strong>96%</strong><span data-en="Answer accuracy" data-ar="دقة الإجابات">Answer accuracy</span></div>
+          <div class="metric"><strong>100%</strong><span data-en="Correct refusals" data-ar="رفض صحيح">Correct refusals</span></div>
+        </div>
+        <p class="metrics-note" data-en="Measured on a 30-question golden set" data-ar="تم القياس على مجموعة اختبار من 30 سؤالاً">Measured on a 30-question golden set</p>
         <p class="stack">Python · FastAPI · Qdrant · Ollama · Streamlit · Docker</p>
         <a class="card-link" href="https://github.com/mohanadsaber444/arabic-rag" target="_blank" rel="noopener noreferrer" data-en="View source code ↗" data-ar="عرض الكود المصدري ↗">View source code ↗</a><br><a class="card-link" href="rag-guide.html" data-en="Read project notes ↗" data-ar="اقرأ شرح المشروع ↗">Read project notes ↗</a>
         <img class="card-img" src="arabic-rag-ui.png" alt="Arabic RAG System interface: Arabic and English questions with cited answers and sources" loading="lazy">
